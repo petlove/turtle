@@ -189,7 +189,7 @@ act_as_notification model: 'order',
 The topic name that will be publicated follows the structure:
 ```ruby
 "#{ENV['APP_NAME']}_#{ENV['APP_ENV']}_#{model}_event_#{event_raised}"
-# => kangaroo_production_order_event_created
+# => my_app_production_order_event_created
 ```
 
 And the content will be:
